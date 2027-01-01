@@ -1,0 +1,9 @@
+*
+!pyproject.toml
+!app/
+!scripts/
+!eval/
+**/__pycache__/
+**/.env
+**/.env.*
+eval/results/

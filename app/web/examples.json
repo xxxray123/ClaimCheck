@@ -1,0 +1,1202 @@
+{
+  "examples": [
+    {
+      "topic": "Gene editing",
+      "claim": "The repair of Cas9-induced double strand breaks in human DNA is error-prone.",
+      "dense": {
+        "status": "ok",
+        "claim_verdict": "SUPPORT",
+        "document_verdicts": [
+          {
+            "doc_id": 44172171,
+            "title": "Kinetics and Fidelity of the Repair of Cas9-Induced Double-Strand DNA Breaks",
+            "label": "SUPPORT",
+            "rerank_score": null,
+            "rationale": "The paper explicitly states that the repair of Cas9-induced double-strand breaks tends to be error-prone ('Furthermore, repair of the DSBs tends to be error prone').",
+            "evidences": [
+              {
+                "sent_idx": 4,
+                "text": "Furthermore, repair of the DSBs tends to be error prone."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 42520882,
+            "title": "Slipped (CTG)•(CAG) repeats can be correctly repaired, escape repair or undergo error-prone repair",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper discusses the repair of slipped-DNA repeats using human cell extracts, but it does not mention the repair of Cas9-induced double strand breaks in human DNA.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 5765455,
+            "title": "Reactive oxygen species, DNA damage, and error-prone repair: a model for genomic instability with progression in myeloid leukemia?",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper discusses DNA damage and error-prone repair of double-strand breaks in a mouse model of myeloid leukemic disease progression, but it does not contain any information regarding the repair of Cas9-induced double strand breaks in human DNA.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 21793890,
+            "title": "BCR/ABL modifies the kinetics and fidelity of DNA double-strand breaks repair in hematopoietic cells.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper discusses BCR/ABL-positive leukemia cells and Cas9-induced double strand breaks are not mentioned in the text.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 25813706,
+            "title": "Strand-specific mismatch correction in nuclear extracts of human and Drosophila melanogaster cell lines.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper discusses mismatch repair in nuclear extracts of human and Drosophila cell lines, but it does not mention Cas9-induced double strand breaks or their repair.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "dense",
+          "latency_ms": {
+            "retrieval_ms": 21.047040994744748,
+            "rerank_ms": 0.0,
+            "llm_ms": 2868.7456249899697,
+            "total_ms": 2896.7487909831107
+          },
+          "token_usage": {
+            "input_tokens": 2055,
+            "output_tokens": 425,
+            "estimated_cost_usd": 0.001679
+          }
+        }
+      },
+      "hybrid_rerank": {
+        "status": "ok",
+        "claim_verdict": "SUPPORT",
+        "document_verdicts": [
+          {
+            "doc_id": 44172171,
+            "title": "Kinetics and Fidelity of the Repair of Cas9-Induced Double-Strand DNA Breaks",
+            "label": "SUPPORT",
+            "rerank_score": 0.9998444318771362,
+            "rationale": "The paper explicitly states that the repair of Cas9-induced double-strand breaks tends to be error-prone.",
+            "evidences": [
+              {
+                "sent_idx": 4,
+                "text": "Furthermore, repair of the DSBs tends to be error prone."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 5765455,
+            "title": "Reactive oxygen species, DNA damage, and error-prone repair: a model for genomic instability with progression in myeloid leukemia?",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.9666074514389038,
+            "rationale": "The paper discusses DNA damage and error-prone repair of double-strand breaks in a mouse model of myeloid leukemic disease progression, but it does not contain information about the repair of Cas9-induced double strand breaks in human DNA.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 20420780,
+            "title": "The ACF1 complex is required for DNA double-strand break repair in human cells.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.9531851410865784,
+            "rationale": "The provided text mentions that DNA double-strand breaks are repaired via nonhomologous end-joining (NHEJ) or homologous recombination (HR), but it does not state whether the repair of Cas9-induced double strand breaks (or general DSBs via NHEJ/HR) is error-prone.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 25462689,
+            "title": "Genetic and physical analysis of double-strand break repair and recombination in Saccharomyces cerevisiae.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.9174507260322571,
+            "rationale": "The paper discusses Cas9-induced double strand breaks in human DNA, whereas the source text only investigates HO endonuclease-induced double-strand break repair in yeast (Saccharomyces cerevisiae).",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 30122260,
+            "title": "Interplays between ATM/Tel1 and ATR/Mec1 in sensing and signaling DNA double-strand breaks.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.8901873230934143,
+            "rationale": "The provided text discusses DNA double-strand breaks, checkpoints, and mammalian protein kinases ATM and ATR, but does not contain information about the repair of Cas9-induced double strand breaks in human DNA or whether that repair is error-prone.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "hybrid_rerank",
+          "latency_ms": {
+            "retrieval_ms": 33.86341698933393,
+            "rerank_ms": 251.66508299298584,
+            "llm_ms": 2978.273499989882,
+            "total_ms": 3270.1592500088736
+          },
+          "token_usage": {
+            "input_tokens": 2133,
+            "output_tokens": 467,
+            "estimated_cost_usd": 0.0018074
+          }
+        }
+      }
+    },
+    {
+      "topic": "Insomnia",
+      "claim": "Insomnia can be effectively treated with cognitive behavioral therapy.",
+      "dense": {
+        "status": "ok",
+        "claim_verdict": "SUPPORT",
+        "document_verdicts": [
+          {
+            "doc_id": 5912283,
+            "title": "Cognitive behavioral therapy vs zopiclone for treatment of chronic primary insomnia in older adults: a randomized controlled trial.",
+            "label": "SUPPORT",
+            "rerank_score": null,
+            "rationale": "The study examined the efficacy of cognitive behavioral therapy (CBT) for insomnia and concluded that CBT resulted in improved short- and long-term outcomes and is effective in the management of insomnia.",
+            "evidences": [
+              {
+                "sent_idx": 2,
+                "text": "OBJECTIVE To examine short- and long-term clinical efficacy of cognitive behavioral therapy (CBT) and pharmacological treatment in older adults experiencing chronic primary insomnia.   \n"
+              },
+              {
+                "sent_idx": 7,
+                "text": "RESULTS CBT resulted in improved short- and long-term outcomes compared with zopiclone on 3 out of 4 outcome measures."
+              },
+              {
+                "sent_idx": 12,
+                "text": "CONCLUSION These results suggest that interventions based on CBT are superior to zopiclone treatment both in short- and long-term management of insomnia in older adults.   \n"
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 21373821,
+            "title": "A parasomnia overlap disorder involving sleepwalking, sleep terrors, and REM sleep behavior disorder in 33 polysomnographically confirmed cases.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses a parasomnia overlap disorder involving sleepwalking, sleep terrors, and REM sleep behavior disorder, but does not contain any information regarding the treatment of insomnia with cognitive behavioral therapy.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 17973630,
+            "title": "Mindfulness meditation and improvement in sleep quality and daytime impairment among older adults with sleep disturbances: a randomized clinical trial.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper investigates mindfulness meditation and sleep hygiene education, but it does not mention cognitive behavioral therapy as a treatment for insomnia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 24346598,
+            "title": "Long-term, nightly benzodiazepine treatment of injurious parasomnias and other disorders of disrupted nocturnal sleep in 170 adults.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper discusses the treatment of chronic, severe insomnia using benzodiazepines, but it does not contain information regarding whether cognitive behavioral therapy can effectively treat insomnia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 12672066,
+            "title": "Behavioral treatment of obesity in patients encountered in primary care settings: a systematic review.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper focuses on the behavioral treatment of obesity in primary care settings and does not contain any information regarding the treatment of insomnia with cognitive behavioral therapy.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "dense",
+          "latency_ms": {
+            "retrieval_ms": 104.38483298639767,
+            "rerank_ms": 0.0,
+            "llm_ms": 3026.745250012027,
+            "total_ms": 3141.769458015915
+          },
+          "token_usage": {
+            "input_tokens": 3591,
+            "output_tokens": 419,
+            "estimated_cost_usd": 0.0021248
+          }
+        }
+      },
+      "hybrid_rerank": {
+        "status": "ok",
+        "claim_verdict": "SUPPORT",
+        "document_verdicts": [
+          {
+            "doc_id": 5912283,
+            "title": "Cognitive behavioral therapy vs zopiclone for treatment of chronic primary insomnia in older adults: a randomized controlled trial.",
+            "label": "SUPPORT",
+            "rerank_score": 0.991413950920105,
+            "rationale": "The study examined the efficacy of cognitive behavioral therapy (CBT) for chronic primary insomnia and concluded that CBT results in improved short- and long-term outcomes and is effective in the management of insomnia.",
+            "evidences": [
+              {
+                "sent_idx": 2,
+                "text": "OBJECTIVE To examine short- and long-term clinical efficacy of cognitive behavioral therapy (CBT) and pharmacological treatment in older adults experiencing chronic primary insomnia.   \n"
+              },
+              {
+                "sent_idx": 7,
+                "text": "RESULTS CBT resulted in improved short- and long-term outcomes compared with zopiclone on 3 out of 4 outcome measures."
+              },
+              {
+                "sent_idx": 12,
+                "text": "CONCLUSION These results suggest that interventions based on CBT are superior to zopiclone treatment both in short- and long-term management of insomnia in older adults.   \n"
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 24865781,
+            "title": "A comparison of pharmacological (amitriptyline HCL) and nonpharmacological (cognitive-behavioral) therapies for chronic tension headaches.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.4129121005535126,
+            "rationale": "The paper discusses the treatment of chronic tension headaches with cognitive-behavioral therapy, but provides no information regarding the treatment of insomnia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 7627167,
+            "title": "Brief, four-session group CBT reduces binge eating behaviors among bariatric surgery candidates.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.0631926879286766,
+            "rationale": "The paper discusses cognitive behavioral therapy for treating binge eating behaviors among bariatric surgery candidates, but does not provide information regarding the treatment of insomnia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 17973630,
+            "title": "Mindfulness meditation and improvement in sleep quality and daytime impairment among older adults with sleep disturbances: a randomized clinical trial.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.05433036759495735,
+            "rationale": "The paper discusses the efficacy of mindfulness meditation and sleep hygiene education for sleep disturbances, but it does not mention cognitive behavioral therapy as a treatment for insomnia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 24346598,
+            "title": "Long-term, nightly benzodiazepine treatment of injurious parasomnias and other disorders of disrupted nocturnal sleep in 170 adults.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.037865132093429565,
+            "rationale": "The paper discusses the treatment of chronic, severe insomnia using benzodiazepines, but does not evaluate cognitive behavioral therapy for the treatment of insomnia.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "hybrid_rerank",
+          "latency_ms": {
+            "retrieval_ms": 20.957207976607606,
+            "rerank_ms": 151.8768330279272,
+            "llm_ms": 2930.2442079933826,
+            "total_ms": 3109.4166660041083
+          },
+          "token_usage": {
+            "input_tokens": 2962,
+            "output_tokens": 410,
+            "estimated_cost_usd": 0.0019136
+          }
+        }
+      }
+    },
+    {
+      "topic": "Breast cancer",
+      "claim": "ALDH1 expression is associated with better breast cancer outcomes.",
+      "dense": {
+        "status": "ok",
+        "claim_verdict": "CONTRADICT",
+        "document_verdicts": [
+          {
+            "doc_id": 45638119,
+            "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+            "label": "CONTRADICT",
+            "rerank_score": null,
+            "rationale": "The paper states that expression of ALDH1 correlated with poor prognosis, which contradicts the claim that it is associated with better breast cancer outcomes.",
+            "evidences": [
+              {
+                "sent_idx": 4,
+                "text": "In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 24349992,
+            "title": "Oxidative stress in cancer associated fibroblasts drives tumor-stroma co-evolution: A new paradigm for understanding tumor metabolism, the field effect and genomic instability in cancer cells.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses stromal fibroblast caveolin-1 (Cav-1), oxidative stress, and tumor-stroma co-evolution in breast cancer, but does not contain any information regarding ALDH1 expression or its association with breast cancer outcomes.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 14972169,
+            "title": "Teratogen-Induced Oxidative Stress Targets Glyceraldehyde-3-Phosphate Dehydrogenase in the Organogenesis Stage Mouse Embryo",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses teratogen-induced oxidative stress, 4-HNE-protein adducts, and embryonic development in mice. It does not contain any information regarding ALDH1 expression or breast cancer outcomes.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 16734530,
+            "title": "The Association between Single-Nucleotide Polymorphisms of ORAI1 Gene and Breast Cancer in a Taiwanese Population",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses the association of ORAI1 gene SNPs with breast cancer characteristics in a Taiwanese population, but contains no information regarding ALDH1 expression or its association with breast cancer outcomes.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 20886584,
+            "title": "Genetic predictors of taxane-induced neurotoxicity in a SWOG phase III intergroup adjuvant breast cancer treatment trial (S0221)",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper discusses SNPs in the Fanconi Anemia (FA)/BRCA pathway and taxane-induced neurotoxicity in breast cancer patients, but does not contain any information regarding ALDH1 expression or its association with breast cancer outcomes.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "dense",
+          "latency_ms": {
+            "retrieval_ms": 69.31179200182669,
+            "rerank_ms": 0.0,
+            "llm_ms": 2918.2783750002272,
+            "total_ms": 2993.010458012577
+          },
+          "token_usage": {
+            "input_tokens": 2783,
+            "output_tokens": 461,
+            "estimated_cost_usd": 0.0019874000000000003
+          }
+        }
+      },
+      "hybrid_rerank": {
+        "status": "ok",
+        "claim_verdict": "CONTRADICT",
+        "document_verdicts": [
+          {
+            "doc_id": 8963413,
+            "title": "PD-L1 expression in human cancers and its association with clinical outcomes",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.9963265061378479,
+            "rationale": "The paper discusses the association of PD-L1 expression with breast cancer outcomes, but does not provide any information regarding ALDH1 expression and breast cancer outcomes.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 45638119,
+            "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+            "label": "CONTRADICT",
+            "rerank_score": 0.994289755821228,
+            "rationale": "The paper states that ALDH1 expression correlated with poor prognosis in breast carcinomas, which contradicts the claim that it is associated with better outcomes.",
+            "evidences": [
+              {
+                "sent_idx": 4,
+                "text": "In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 23830488,
+            "title": "Expression of circadian genes correlates with liver metastasis and outcomes in colorectal cancer.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.8422046899795532,
+            "rationale": "The paper discusses circadian genes and outcomes in colorectal cancer, but contains no information regarding ALDH1 expression or breast cancer.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 21439640,
+            "title": "Macrophages induce COX-2 expression in breast cancer cells: role of IL-1β autoamplification.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.8103707432746887,
+            "rationale": "The provided paper discusses macrophages, COX-2, ROS, and IL-1β in breast cancer, but contains no information regarding ALDH1 expression or its association with breast cancer outcomes.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 20886584,
+            "title": "Genetic predictors of taxane-induced neurotoxicity in a SWOG phase III intergroup adjuvant breast cancer treatment trial (S0221)",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.5984063148498535,
+            "rationale": "The provided paper discusses genetic predictors of taxane-induced neurotoxicity in breast cancer treatment (focusing on SNPs in the FA/BRCA pathway such as FANCD2 and BRCA1) and does not mention ALDH1 expression or its association with breast cancer outcomes.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "hybrid_rerank",
+          "latency_ms": {
+            "retrieval_ms": 130.47012500464916,
+            "rerank_ms": 150.57041597901843,
+            "llm_ms": 2805.9658340062015,
+            "total_ms": 3094.2991669871844
+          },
+          "token_usage": {
+            "input_tokens": 2639,
+            "output_tokens": 429,
+            "estimated_cost_usd": 0.0018641999999999999
+          }
+        }
+      }
+    },
+    {
+      "topic": "Stem cells",
+      "claim": "All hematopoietic stem cells segregate their chromosomes randomly.",
+      "dense": {
+        "status": "ok",
+        "claim_verdict": "MIXED",
+        "document_verdicts": [
+          {
+            "doc_id": 14550841,
+            "title": "Asymmetric Cell Divisions Sustain Long-Term  Hematopoiesis from Single-sorted Human Fetal Liver Cells ",
+            "label": "CONTRADICT",
+            "rerank_score": null,
+            "rationale": "The paper states that primitive hematopoietic cells undergo asymmetric divisions where proliferative potential and cell cycle properties are unevenly distributed, which contradicts the claim that they segregate their chromosomes randomly.",
+            "evidences": [
+              {
+                "sent_idx": 5,
+                "text": "These results are indicative of asymmetric divisions in primitive hematopoietic cells in which proliferative potential and cell cycle properties are unevenly distributed among daughter cells."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 4421787,
+            "title": "Diverse and heritable lineage imprinting of early haematopoietic progenitors",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses lineage imprinting, fate, and heterogeneity of haematopoietic stem cells and progenitors, but it does not contain any information about whether hematopoietic stem cells segregate their chromosomes randomly or non-randomly.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 4381486,
+            "title": "Haematopoietic stem cells do not asymmetrically segregate chromosomes or retain BrdU",
+            "label": "SUPPORT",
+            "rerank_score": null,
+            "rationale": "Sentence [5] explicitly states that all HSCs (hematopoietic stem cells) segregate their chromosomes randomly.",
+            "evidences": [
+              {
+                "sent_idx": 5,
+                "text": "Sequential administration of 5-chloro-2-deoxyuridine and 5-iodo-2-deoxyuridine indicated that all HSCs segregate their chromosomes randomly."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 13116880,
+            "title": "Hematopoietic stem cell: self-renewal versus differentiation.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses the hierarchical structure, self-renewal, and differentiation of hematopoietic stem cells, but does not contain any information regarding how hematopoietic stem cells segregate their chromosomes.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 2701077,
+            "title": "Hematopoietic stem cell quiescence promotes error-prone DNA repair and mutagenesis.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided text does not contain any information about how hematopoietic stem cells segregate their chromosomes.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "dense",
+          "latency_ms": {
+            "retrieval_ms": 22.072791995014995,
+            "rerank_ms": 0.0,
+            "llm_ms": 2685.2806659881026,
+            "total_ms": 2712.653082999168
+          },
+          "token_usage": {
+            "input_tokens": 2119,
+            "output_tokens": 404,
+            "estimated_cost_usd": 0.0016456999999999997
+          }
+        }
+      },
+      "hybrid_rerank": {
+        "status": "partial_fallback",
+        "claim_verdict": "MIXED",
+        "document_verdicts": [
+          {
+            "doc_id": 4381486,
+            "title": "Haematopoietic stem cells do not asymmetrically segregate chromosomes or retain BrdU",
+            "label": "SUPPORT",
+            "rerank_score": 0.998245120048523,
+            "rationale": "Sentence [5] explicitly states that all HSCs (hematopoietic stem cells) segregate their chromosomes randomly.",
+            "evidences": [
+              {
+                "sent_idx": 5,
+                "text": "Sequential administration of 5-chloro-2-deoxyuridine and 5-iodo-2-deoxyuridine indicated that all HSCs segregate their chromosomes randomly."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 2701077,
+            "title": "Hematopoietic stem cell quiescence promotes error-prone DNA repair and mutagenesis.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.48214757442474365,
+            "rationale": "The provided text does not contain any information regarding how hematopoietic stem cells segregate their chromosomes (randomly or otherwise).",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 14550841,
+            "title": "Asymmetric Cell Divisions Sustain Long-Term  Hematopoiesis from Single-sorted Human Fetal Liver Cells ",
+            "label": "CONTRADICT",
+            "rerank_score": 0.3447064459323883,
+            "rationale": "The paper states that primitive hematopoietic cells undergo asymmetric divisions where properties are unevenly distributed, which contradicts the claim that all hematopoietic stem cells segregate their chromosomes randomly.",
+            "evidences": [
+              {
+                "sent_idx": 5,
+                "text": "These results are indicative of asymmetric divisions in primitive hematopoietic cells in which proliferative potential and cell cycle properties are unevenly distributed among daughter cells."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 13116880,
+            "title": "Hematopoietic stem cell: self-renewal versus differentiation.",
+            "label": null,
+            "rerank_score": 0.2685946822166443,
+            "rationale": "Evidence validation failed.",
+            "evidences": [],
+            "failure": "guardrail"
+          },
+          {
+            "doc_id": 40234452,
+            "title": "HES-1 preserves purified hematopoietic stem cells ex vivo and accumulates side population cells in vivo.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.2610352635383606,
+            "rationale": "The provided paper discusses hematopoietic stem cells and the role of HES-1 in preserving their reconstituting activity, but it contains no information regarding whether hematopoietic stem cells segregate their chromosomes randomly or not.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "hybrid_rerank",
+          "latency_ms": {
+            "retrieval_ms": 40.27716600103304,
+            "rerank_ms": 156.8439999828115,
+            "llm_ms": 3262.1536660008132,
+            "total_ms": 3465.7052499824204
+          },
+          "token_usage": {
+            "input_tokens": 2133,
+            "output_tokens": 402,
+            "estimated_cost_usd": 0.0016449000000000001
+          }
+        }
+      }
+    },
+    {
+      "topic": "Hypoglycemia",
+      "claim": "Hypoglycemia increases the risk of dementia.",
+      "dense": {
+        "status": "partial_fallback",
+        "claim_verdict": null,
+        "document_verdicts": [
+          {
+            "doc_id": 13282296,
+            "title": "Hypoglycemic episodes and risk of dementia in older patients with type 2 diabetes mellitus.",
+            "label": null,
+            "rerank_score": null,
+            "rationale": "Evidence validation failed.",
+            "evidences": [],
+            "failure": "guardrail"
+          },
+          {
+            "doc_id": 14682243,
+            "title": "Dementia incidence and mortality in middle-income countries, and associations with indicators of cognitive reserve: a 10/66 Dementia Research Group population-based cohort study",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses dementia incidence, mortality, and cognitive reserve indicators in middle-income countries, but it contains no information regarding hypoglycemia or its association with the risk of dementia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 11953232,
+            "title": "Impaired Awareness of Hypoglycemia in a Population-Based Sample of Children and Adolescents With Type 1 Diabetes",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The paper discusses the prevalence and clinical associations of impaired awareness of hypoglycemia in children and adolescents with type 1 diabetes, but it does not contain any information regarding dementia or the risk of dementia associated with hypoglycemia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 21472388,
+            "title": "Hypoglycemia: incidence and clinical predictors in a large population-based sample of children and adolescents with IDDM.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses the incidence and clinical predictors of hypoglycemia in children and adolescents with IDDM, but it contains no information regarding dementia or whether hypoglycemia increases the risk of dementia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 37583120,
+            "title": "Body mass index and magnetic resonance markers of brain integrity in adults.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": null,
+            "rationale": "The provided paper discusses the association between body mass index (BMI) and brain metabolites/structure, but it does not contain any information regarding hypoglycemia and its effect on the risk of dementia.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "dense",
+          "latency_ms": {
+            "retrieval_ms": 20.76545901945792,
+            "rerank_ms": 0.0,
+            "llm_ms": 3044.484999991255,
+            "total_ms": 3072.014792007394
+          },
+          "token_usage": {
+            "input_tokens": 3663,
+            "output_tokens": 437,
+            "estimated_cost_usd": 0.0021913999999999996
+          }
+        }
+      },
+      "hybrid_rerank": {
+        "status": "ok",
+        "claim_verdict": "SUPPORT",
+        "document_verdicts": [
+          {
+            "doc_id": 13282296,
+            "title": "Hypoglycemic episodes and risk of dementia in older patients with type 2 diabetes mellitus.",
+            "label": "SUPPORT",
+            "rerank_score": 0.9993113279342651,
+            "rationale": "The study results and conclusions demonstrate that hypoglycemic episodes are associated with a graded increase in the risk of dementia, supporting the claim.",
+            "evidences": [
+              {
+                "sent_idx": 7,
+                "text": "Compared with patients with no hypoglycemia, patients with single or multiple episodes had a graded increase in risk with fully adjusted hazard ratios (HRs): for 1 episode (HR, 1.26; 95% confidence interval [CI], 1.10-1.49); 2 episodes (HR, 1.80; 95% CI, 1.37-2.36); and 3 or more episodes (HR, 1.94; 95% CI, 1.42-2.64)."
+              },
+              {
+                "sent_idx": 11,
+                "text": "CONCLUSIONS Among older patients with type 2 diabetes, a history of severe hypoglycemic episodes was associated with a greater risk of dementia."
+              }
+            ],
+            "failure": null
+          },
+          {
+            "doc_id": 41264017,
+            "title": "Aggregation of vascular risk factors and risk of incident Alzheimer disease.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.8127574920654297,
+            "rationale": "The paper discusses diabetes, hypertension, heart disease, and current smoking as vascular risk factors for Alzheimer's disease, but it does not contain any information about hypoglycemia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 37583120,
+            "title": "Body mass index and magnetic resonance markers of brain integrity in adults.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.7170895338058472,
+            "rationale": "The provided paper discusses the relationship between body mass index (BMI) and brain integrity/markers of dementia (such as Alzheimer's disease), but it does not contain any information regarding hypoglycemia or its effect on the risk of dementia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 13933299,
+            "title": "Midlife Serum Cholesterol and Increased Risk of Alzheimer’s and Vascular Dementia Three Decades Later",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.6557309031486511,
+            "rationale": "The paper investigates midlife serum cholesterol and its relation to Alzheimer's disease and vascular dementia, but does not provide any information about hypoglycemia or its effect on the risk of dementia.",
+            "evidences": [],
+            "failure": null
+          },
+          {
+            "doc_id": 5402581,
+            "title": "Risk of death with atypical antipsychotic drug treatment for dementia: meta-analysis of randomized placebo-controlled trials.",
+            "label": "NOT_ENOUGH_INFO",
+            "rerank_score": 0.5012120604515076,
+            "rationale": "The paper discusses the risk of death with atypical antipsychotic drug treatment for dementia, but it contains no information regarding hypoglycemia or its effect on the risk of dementia.",
+            "evidences": [],
+            "failure": null
+          }
+        ],
+        "metadata": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "retrieval_mode": "hybrid_rerank",
+          "latency_ms": {
+            "retrieval_ms": 21.100333979120478,
+            "rerank_ms": 150.80925001529977,
+            "llm_ms": 3018.440499989083,
+            "total_ms": 3199.6672919776756
+          },
+          "token_usage": {
+            "input_tokens": 3498,
+            "output_tokens": 428,
+            "estimated_cost_usd": 0.0021193999999999996
+          }
+        }
+      }
+    }
+  ],
+  "abstracts": {
+    "2701077": [
+      "Most adult stem cells, including hematopoietic stem cells (HSCs), are maintained in a quiescent or resting state in vivo.",
+      "Quiescence is widely considered to be an essential protective mechanism for stem cells that minimizes endogenous stress caused by cellular respiration and DNA replication.",
+      "We demonstrate that HSC quiescence can also have detrimental effects.",
+      "We found that HSCs have unique cell-intrinsic mechanisms ensuring their survival in response to ionizing irradiation (IR), which include enhanced prosurvival gene expression and strong activation of p53-mediated DNA damage response.",
+      "We show that quiescent and proliferating HSCs are equally radioprotected but use different types of DNA repair mechanisms.",
+      "We describe how nonhomologous end joining (NHEJ)-mediated DNA repair in quiescent HSCs is associated with acquisition of genomic rearrangements, which can persist in vivo and contribute to hematopoietic abnormalities.",
+      "Our results demonstrate that quiescence is a double-edged sword that renders HSCs intrinsically vulnerable to mutagenesis following DNA damage."
+    ],
+    "4381486": [
+      "Stem cells are proposed to segregate chromosomes asymmetrically during self-renewing divisions so that older (‘immortal’) DNA strands are retained in daughter stem cells whereas newly synthesized strands segregate to differentiating cells.",
+      "Stem cells are also proposed to retain DNA labels, such as 5-bromo-2-deoxyuridine (BrdU), either because they segregate chromosomes asymmetrically or because they divide slowly.",
+      "However, the purity of stem cells among BrdU-label-retaining cells has not been documented in any tissue, and the ‘immortal strand hypothesis’ has not been tested in a system with definitive stem cell markers.",
+      "Here we tested these hypotheses in haematopoietic stem cells (HSCs), which can be highly purified using well characterized markers.",
+      "We administered BrdU to newborn mice, mice treated with cyclophosphamide and granulocyte colony-stimulating factor, and normal adult mice for 4 to 10 days, followed by 70 days without BrdU. In each case, less than 6% of HSCs retained BrdU and less than 0.5% of all BrdU-retaining haematopoietic cells were HSCs, revealing that BrdU has poor specificity and poor sensitivity as an HSC marker.",
+      "Sequential administration of 5-chloro-2-deoxyuridine and 5-iodo-2-deoxyuridine indicated that all HSCs segregate their chromosomes randomly.",
+      "Division of individual HSCs in culture revealed no asymmetric segregation of the label.",
+      "Thus, HSCs cannot be identified on the basis of BrdU-label retention and do not retain older DNA strands during division, indicating that these are not general properties of stem cells."
+    ],
+    "4421787": [
+      "Haematopoietic stem cells (HSCs) and their subsequent progenitors produce blood cells, but the precise nature and kinetics of this production is a contentious issue.",
+      "In one model, lymphoid and myeloid production branch after the lymphoid-primed multipotent progenitor (LMPP), with both branches subsequently producing dendritic cells.",
+      "However, this model is based mainly on in vitro clonal assays and population-based tracking in vivo, which could miss in vivo single-cell complexity.",
+      "Here we avoid these issues by using a new quantitative version of ‘cellular barcoding’ to trace the in vivo fate of hundreds of LMPPs and HSCs at the single-cell level.",
+      "These data demonstrate that LMPPs are highly heterogeneous in the cell types that they produce, separating into combinations of lymphoid-, myeloid- and dendritic-cell-biased producers.",
+      "Conversely, although we observe a known lineage bias of some HSCs, most cellular output is derived from a small number of HSCs that each generates all cell types.",
+      "Crucially, in vivo analysis of the output of sibling cells derived from single LMPPs shows that they often share a similar fate, suggesting that the fate of these progenitors was imprinted.",
+      "Furthermore, as this imprinting is also observed for dendritic-cell-biased LMPPs, dendritic cells may be considered a distinct lineage on the basis of separate ancestry.",
+      "These data suggest a ‘graded commitment’ model of haematopoiesis, in which heritable and diverse lineage imprinting occurs earlier than previously thought."
+    ],
+    "5402581": [
+      "CONTEXT Atypical antipsychotic medications are widely used to treat delusions, aggression, and agitation in people with Alzheimer disease and other dementia; however, concerns have arisen about the increased risk for cerebrovascular adverse events, rapid cognitive decline, and mortality with their use.   \n",
+      "OBJECTIVE To assess the evidence for increased mortality from atypical antipsychotic drug treatment for people with dementia.   \n",
+      "DATA SOURCES MEDLINE (1966 to April 2005), the Cochrane Controlled Trials Register (2005, Issue 1), meetings presentations (1997-2004), and information from the sponsors were searched using the terms for atypical antipsychotic drugs (aripiprazole, clozapine, olanzapine, quetiapine, risperidone, and ziprasidone), dementia, Alzheimer disease, and clinical trial.   ",
+      "STUDY SELECTION Published and unpublished randomized placebo-controlled, parallel-group clinical trials of atypical antipsychotic drugs marketed in the United States to treat patients with Alzheimer disease or dementia were selected by consensus of the authors.   \n",
+      "DATA EXTRACTION Trials, baseline characteristics, outcomes, all-cause dropouts, and deaths were extracted by one reviewer; treatment exposure was obtained or estimated.",
+      "Data were checked by a second reviewer.   \n",
+      "DATA SYNTHESIS Fifteen trials (9 unpublished), generally 10 to 12 weeks in duration, including 16 contrasts of atypical antipsychotic drugs with placebo met criteria (aripiprazole [n = 3], olanzapine [n = 5], quetiapine [n = 3], risperidone [n = 5]).",
+      "A total of 3353 patients were randomized to study drug and 1757 were randomized to placebo.",
+      "Outcomes were assessed using standard methods (with random- or fixed-effects models) to calculate odds ratios (ORs) and risk differences based on patients randomized and relative risks based on total exposure to treatment.",
+      "There were no differences in dropouts.",
+      "Death occurred more often among patients randomized to drugs (118 [3.5%] vs 40 [2.3%].",
+      "The OR by meta-analysis was 1.54; 95% confidence interval [CI], 1.06-2.23; P = .02; and risk difference was 0.01; 95% CI, 0.004-0.02; P = .01).",
+      "Sensitivity analyses did not show evidence for differential risks for individual drugs, severity, sample selection, or diagnosis.   \n",
+      "CONCLUSIONS Atypical antipsychotic drugs may be associated with a small increased risk for death compared with placebo.",
+      "This risk should be considered within the context of medical need for the drugs, efficacy evidence, medical comorbidity, and the efficacy and safety of alternatives.",
+      "Individual patient analyses modeling survival and causes of death are needed."
+    ],
+    "5765455": [
+      "Myelodysplastic syndromes (MDS) comprise a heterogeneous group of disorders characterized by ineffective hematopoiesis, with an increased propensity to develop acute myelogenous leukemia (AML).",
+      "The molecular basis for MDS progression is unknown, but a key element in MDS disease progression is loss of chromosomal material (genomic instability).",
+      "Using our two-step mouse model for myeloid leukemic disease progression involving overexpression of human mutant NRAS and BCL2 genes, we show that there is a stepwise increase in the frequency of DNA damage leading to an increased frequency of error-prone repair of double-strand breaks (DSB) by nonhomologous end-joining.",
+      "There is a concomitant increase in reactive oxygen species (ROS) in these transgenic mice with disease progression.",
+      "Importantly, RAC1, an essential component of the ROS-producing NADPH oxidase, is downstream of RAS, and we show that ROS production in NRAS/BCL2 mice is in part dependent on RAC1 activity.",
+      "DNA damage and error-prone repair can be decreased or reversed in vivo by N-acetyl cysteine antioxidant treatment.",
+      "Our data link gene abnormalities to constitutive DNA damage and increased DSB repair errors in vivo and provide a mechanism for an increase in the error rate of DNA repair with MDS disease progression.",
+      "These data suggest treatment strategies that target RAS/RAC pathways and ROS production in human MDS/AML."
+    ],
+    "5912283": [
+      "CONTEXT Insomnia is a common condition in older adults and is associated with a number of adverse medical, social, and psychological consequences.",
+      "Previous research has suggested beneficial outcomes of both psychological and pharmacological treatments, but blinded placebo-controlled trials comparing the effects of these treatments are lacking.   \n",
+      "OBJECTIVE To examine short- and long-term clinical efficacy of cognitive behavioral therapy (CBT) and pharmacological treatment in older adults experiencing chronic primary insomnia.   \n",
+      "DESIGN, SETTING, AND PARTICIPANTS A randomized, double-blinded, placebo-controlled trial of 46 adults (mean age, 60.8 y; 22 women) with chronic primary insomnia conducted between January 2004 and December 2005 in a single Norwegian university-based outpatient clinic for adults and elderly patients.   \n",
+      "INTERVENTION CBT (sleep hygiene, sleep restriction, stimulus control, cognitive therapy, and relaxation; n = 18), sleep medication (7.5-mg zopiclone each night; n = 16), or placebo medication (n = 12).",
+      "All treatment duration was 6 weeks, and the 2 active treatments were followed up at 6 months.   \n",
+      "MAIN OUTCOME MEASURES Ambulant clinical polysomnographic data and sleep diaries were used to determine total wake time, total sleep time, sleep efficiency, and slow-wave sleep (only assessed using polysomnography) on all 3 assessment points.   \n",
+      "RESULTS CBT resulted in improved short- and long-term outcomes compared with zopiclone on 3 out of 4 outcome measures.",
+      "For most outcomes, zopiclone did not differ from placebo.",
+      "Participants receiving CBT improved their sleep efficiency from 81.4% at pretreatment to 90.1% at 6-month follow-up compared with a decrease from 82.3% to 81.9% in the zopiclone group.",
+      "Participants in the CBT group spent much more time in slow-wave sleep (stages 3 and 4) compared with those in other groups, and spent less time awake during the night.",
+      "Total sleep time was similar in all 3 groups; at 6 months, patients receiving CBT had better sleep efficiency using polysomnography than those taking zopiclone.   \n",
+      "CONCLUSION These results suggest that interventions based on CBT are superior to zopiclone treatment both in short- and long-term management of insomnia in older adults.   \n",
+      "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00295386."
+    ],
+    "7627167": [
+      "BACKGROUND The objective of this study was to evaluate the effectiveness of a brief, 4-session cognitive behavioral, group psychotherapy for binge eating among bariatric surgery candidates at an academic medical center.",
+      "Binge eating behaviors have been linked to poorer outcomes among bariatric surgery patients, and binge eating disorder have be considered a contraindication in surgery programs, some of which have mandated preoperative binge eating treatment.",
+      "However, no previous studies have examined whether a preoperative binge eating intervention could successfully reduce binge eating behaviors among severely obese bariatric surgery candidates.   \n",
+      "METHODS A total of 243 bariatric surgery candidates completed a brief cognitive behavioral group treatment for binge eating behaviors and were administered the Binge Eating Scale and reported the number of weekly binge eating episodes at the initial psychological evaluation and again after the group sessions.",
+      "The study used a pre-post intervention design.   \n",
+      "RESULTS The results suggested significant reductions in both binge eating behaviors and cognitions and binge eating episodes after the group intervention.",
+      "The intervention's effectiveness did not differ according to gender or ethnicity (black versus white).   \n",
+      "CONCLUSION A brief cognitive behavioral intervention can reduce binge eating behaviors among bariatric surgery candidates.",
+      "Given the potential influence of binge eating on outcomes, bariatric surgery programs could benefit by treating binge eating before surgery."
+    ],
+    "8963413": [
+      "PD-L1 is an immunoinhibitory molecule that suppresses the activation of T cells, leading to the progression of tumors.",
+      "Overexpression of PD-L1 in cancers such as gastric cancer, hepatocellular carcinoma, renal cell carcinoma, esophageal cancer, pancreatic cancer, ovarian cancer, and bladder cancer is associated with poor clinical outcomes.",
+      "In contrast, PD-L1 expression correlates with better clinical outcomes in breast cancer and merkel cell carcinoma.",
+      "The prognostic value of PD-L1 expression in lung cancer, colorectal cancer, and melanoma is controversial.",
+      "Blocking antibodies that target PD-1 and PD-L1 have achieved remarkable response rates in cancer patients who have PD-L1-overexpressing tumors.",
+      "However, using PD-L1 as an exclusive predictive biomarker for cancer immunotherapy is questionable due to the low accuracy of PD-L1 immunohistochemistry staining.",
+      "Factors that affect the accuracy of PD-L1 immunohistochemistry staining are as follows.",
+      "First, antibodies used in different studies have different sensitivity.",
+      "Second, in different studies, the cut-off value of PD-L1 staining positivity is different.",
+      "Third, PD-L1 expression in tumors is not uniform, and sampling time and location may affect the results of PD-L1 staining.",
+      "Therefore, better understanding of tumor microenvironment and use of other biomarkers such as gene marker and combined index are necessary to better identify patients who will benefit from PD-1/PD-L1 checkpoint blockade therapy."
+    ],
+    "11953232": [
+      "OBJECTIVE To determine the prevalence and clinical associations of impaired awareness of hypoglycemia in a population-based sample of children and adolescents with type 1 diabetes.   ",
+      "RESEARCH DESIGN AND METHODS A validated questionnaire was administered to 656 patients with type 1 diabetes over a 6-month period to determine hypoglycemia awareness status.",
+      "Case ascertainment was 79% of the clinic population.",
+      "The rate of severe hypoglycemia was determined by data collected prospectively in the preceding year.   \n",
+      "RESULTS Impaired awareness of hypoglycemia was present in 29% of patients.",
+      "Patients with impaired awareness of hypoglycemia had an earlier onset of diabetes (P < 0.001), were younger (P < 0.001), and had lower mean levels of A1C since diabetes onset (P = 0.006) and at their last visit (P = 0.001).",
+      "The overall rate of severe hypoglycemia was 24.5 episodes per 100 patient-years in the preceding year.",
+      "The severe hypoglycemia rate was higher in those with impaired awareness of hypoglycemia (37.1 vs. 19.3 episodes per 100 patient-years, P < 0.001).",
+      "Among patients aged <6 years (n = 46), 59% of care providers reported impaired awareness of hypoglycemia, and the rate of severe hypoglycemia was significantly higher in those reporting impaired awareness (33.3 vs. 52 episodes per 100 patient-years, P = 0.02).",
+      "More patients with recurrent hypoglycemia reported impaired awareness of hypoglycemia (47 vs. 28%, P = 0.03).   \n",
+      "CONCLUSIONS A significant proportion of children and adolescents with type 1 diabetes have impaired awareness of hypoglycemia.",
+      "Screening for impaired awareness is an important component of routine diabetes care and can identify patients at increased risk of a severe hypoglycemic event."
+    ],
+    "12672066": [
+      "IMPORTANCE In 2011, the Centers for Medicare & Medicaid Services (CMS) approved intensive behavioral weight loss counseling for approximately 14 face-to-face, 10- to 15-minute sessions over 6 months for obese beneficiaries in primary care settings, when delivered by physicians and other CMS-defined primary care practitioners.   \n",
+      "OBJECTIVE To conduct a systematic review of behavioral counseling for overweight and obese patients recruited from primary care, as delivered by primary care practitioners working alone or with trained interventionists (eg, medical assistants, registered dietitians), or by trained interventionists working independently.   ",
+      "EVIDENCE REVIEW We searched PubMed, CINAHL, and EMBASE for randomized controlled trials published between January 1980 and June 2014 that recruited overweight and obese patients from primary care; provided behavioral counseling (ie, diet, exercise, and behavioral therapy) for at least 3 months, with at least 6 months of postrandomization follow-up; included at least 15 participants per treatment group and objectively measured weights; and had a comparator, an intention-to-treat analysis, and attrition of less than 30% at 1 year or less than 40% at longer follow-up.   \n",
+      "FINDINGS Review of 3304 abstracts yielded 12 trials, involving 3893 participants, that met inclusion-exclusion criteria and prespecified quality ratings.",
+      "No studies were found in which primary care practitioners delivered counseling that followed the CMS guidelines.",
+      "Mean 6-month weight changes from baseline in the intervention groups ranged from a loss of 0.3 kg to 6.6 kg.",
+      "In the control group, mean change ranged from a gain of 0.9 kg to a loss of 2.0 kg.",
+      "Weight loss in both groups generally declined with longer follow-up (12-24 months).",
+      "Interventions that prescribed both reduced energy intake (eg, ≥ 500 kcal/d) and increased physical activity (eg, ≥150 minutes a week of walking), with traditional behavioral therapy, generally produced larger weight loss than interventions without all 3 specific components.",
+      "In the former trials, more treatment sessions, delivered in person or by telephone by trained interventionists, were associated with greater mean weight loss and likelihood of patients losing 5% or more of baseline weight.   \n",
+      "CONCLUSIONS AND RELEVANCE Intensive behavioral counseling can induce clinically meaningful weight loss, but there is little research on primary care practitioners providing such care.",
+      "The present findings suggest that a range of trained interventionists, who deliver counseling in person or by telephone, could be considered for treating overweight or obesity in patients encountered in primary care settings."
+    ],
+    "13116880": [
+      "The mammalian blood system, containing more than 10 distinct mature cell types, stands on one specific cell type, hematopoietic stem cell (HSC).",
+      "Within the system, only HSCs possess the ability of both multipotency and self-renewal.",
+      "Multipotency is the ability to differentiate into all functional blood cells.",
+      "Self-renewal is the ability to give rise to HSC itself without differentiation.",
+      "Since mature blood cells (MBCs) are predominantly short-lived, HSCs continuously provide more differentiated progenitors while properly maintaining the HSC pool size throughout life by precisely balancing self-renewal and differentiation.",
+      "Thus, understanding the mechanisms of self-renewal and differentiation of HSC has been a central issue.",
+      "In this review, we focus on the hierarchical structure of the hematopoietic system, the current understanding of microenvironment and molecular cues regulating self-renewal and differentiation of adult HSCs, and the currently emerging systems approaches to understand HSC biology."
+    ],
+    "13282296": [
+      "CONTEXT Although acute hypoglycemia may be associated with cognitive impairment in children with type 1 diabetes, no studies to date have evaluated whether hypoglycemia is a risk factor for dementia in older patients with type 2 diabetes.   \n",
+      "OBJECTIVE To determine if hypoglycemic episodes severe enough to require hospitalization are associated with an increased risk of dementia in a population of older patients with type 2 diabetes followed up for 27 years.   \n",
+      "DESIGN, SETTING, AND PATIENTS A longitudinal cohort study from 1980-2007 of 16,667 patients with a mean age of 65 years and type 2 diabetes who are members of an integrated health care delivery system in northern California.   \n",
+      "MAIN OUTCOME MEASURE Hypoglycemic events from 1980-2002 were collected and reviewed using hospital discharge and emergency department diagnoses.",
+      "Cohort members with no prior diagnoses of dementia, mild cognitive impairment, or general memory complaints as of January 1, 2003, were followed up for a dementia diagnosis through January 15, 2007.",
+      "Dementia risk was examined using Cox proportional hazard regression models, adjusted for age, sex, race/ethnicity, education, body mass index, duration of diabetes, 7-year mean glycated hemoglobin, diabetes treatment, duration of insulin use, hyperlipidemia, hypertension, cardiovascular disease, stroke, transient cerebral ischemia, and end-stage renal disease.   \n",
+      "RESULTS At least 1 episode of hypoglycemia was diagnosed in 1465 patients (8.8%) and dementia was diagnosed in 1822 patients (11%) during follow-up; 250 patients had both dementia and at least 1 episode of hypoglycemia (16.95%).",
+      "Compared with patients with no hypoglycemia, patients with single or multiple episodes had a graded increase in risk with fully adjusted hazard ratios (HRs): for 1 episode (HR, 1.26; 95% confidence interval [CI], 1.10-1.49); 2 episodes (HR, 1.80; 95% CI, 1.37-2.36); and 3 or more episodes (HR, 1.94; 95% CI, 1.42-2.64).",
+      "The attributable risk of dementia between individuals with and without a history of hypoglycemia was 2.39% per year (95% CI, 1.72%-3.01%).",
+      "Results were not attenuated when medical utilization rates, length of health plan membership, or time since initial diabetes diagnosis were added to the model.",
+      "When examining emergency department admissions for hypoglycemia for association with risk of dementia (535 episodes), results were similar (compared with patients with 0 episodes) with fully adjusted HRs: for 1 episode (HR, 1.42; 95% CI, 1.12-1.78) and for 2 or more episodes (HR, 2.36; 95% CI, 1.57-3.55).   \n",
+      "CONCLUSIONS Among older patients with type 2 diabetes, a history of severe hypoglycemic episodes was associated with a greater risk of dementia.",
+      "Whether minor hypoglycemic episodes increase risk of dementia is unknown."
+    ],
+    "13933299": [
+      "Aims:",
+      "To investigate midlife cholesterol in relation to Alzheimer’s disease (AD) and vascular dementia (VaD) in a large multiethnic cohort of women and men.",
+      "Methods: The Kaiser Permanente Northern California Medical Group (healthcare delivery organization) formed the database for this study.",
+      "The 9,844 participants underwent detailed health evaluations during 1964–1973 at ages 40–45 years; they were still members of the health plan in 1994.",
+      "AD and VaD were ascertained by medical records between 1 January 1994 and 1 June 2007.",
+      "Cox proportional hazards models – adjusted for age, education, race/ethnic group, sex, midlife diabetes, hypertension, BMI and late-life stroke – were conducted.",
+      "Results:",
+      "In total, 469 participants had AD and 127 had VaD. With desirable cholesterol levels (<200 mg/dl) as a reference, hazard ratios (HR) and 95% CI for AD were 1.23 (0.97–1.55) and 1.57 (1.23–2.01) for borderline (200–239 mg/dl) and high cholesterol (≥240 mg/dl), respectively.",
+      "HR and 95% CI for VaD were 1.50 (1.01–2.23) for borderline and 1.26 (0.82–1.96) for high cholesterol.",
+      "Further analyses for AD (cholesterol quartiles, 1st quartile reference) indicated that cholesterol levels >220 mg/dl were a significant risk factor: HR were 1.31 (1.01–1.71; 3rd quartile, 221–248 mg/dl) and 1.58 (1.22–2.06; 4th quartile, 249–500 mg/dl).",
+      "Conclusion: Midlife serum total cholesterol was associated with an increased risk of AD and VaD. Even moderately elevated cholesterol increased dementia risk.",
+      "Dementia risk factors need to be addressed as early as midlife, before underlying disease(s) or symptoms appear."
+    ],
+    "14550841": [
+      "Hematopoietic stem cells (HSCs) in adult marrow are believed to be derived from fetal liver precursors.",
+      "To study cell kinetics involved in long-term hematopoiesis, we studied single-sorted candidate HSCs from fetal liver that were cultured in the presence of a mixture of stimulatory cytokines.",
+      "After 8–10 d, the number of cells in primary cultures varied from 10,000 cells.",
+      "Single cells in slow growing colonies were recloned upon reaching a 100–200 cell stage.",
+      "Strikingly, the number of cells in subclones varied widely again.",
+      "These results are indicative of asymmetric divisions in primitive hematopoietic cells in which proliferative potential and cell cycle properties are unevenly distributed among daughter cells.",
+      "The continuous generation of functional heterogeneity among the clonal progeny of HSCs is in support of intrinsic control of stem cell fate and provides a model for the long-term maintenance of hematopoiesis in vitro and in vivo."
+    ],
+    "14682243": [
+      "BACKGROUND Results of the few cohort studies from countries with low incomes or middle incomes suggest a lower incidence of dementia than in high-income countries.",
+      "We assessed incidence of dementia according to criteria from the 10/66 Dementia Research Group and Diagnostic and Statistical Manual of Mental Disorders (DSM) IV, the effect of dementia at baseline on mortality, and the independent effects of age, sex, socioeconomic position, and indicators of cognitive reserve.   \n",
+      "METHODS We did a population-based cohort study of all people aged 65 years and older living in urban sites in Cuba, the Dominican Republic, and Venezuela, and rural and urban sites in Peru, Mexico, and China, with ascertainment of incident 10/66 and DSM-IV dementia 3-5 years after cohort inception.",
+      "We used questionnaires to obtain information about age in years, sex, educational level, literacy, occupational attainment, and number of household assets.",
+      "We obtained information about mortality from all sites.",
+      "For participants who had died, we interviewed a friend or relative to ascertain the likelihood that they had dementia before death.   \n",
+      "FINDINGS 12,887 participants were interviewed at baseline.",
+      "11,718 were free of dementia, of whom 8137 (69%) were reinterviewed, contributing 34,718 person-years of follow-up.",
+      "Incidence for 10/66 dementia varied between 18·2 and 30·4 per 1000 person-years, and were 1·4-2·7 times higher than were those for DSM-IV dementia (9·9-15·7 per 1000 person-years).",
+      "Mortality hazards were 1·56-5·69 times higher in individuals with dementia at baseline than in those who were dementia-free.",
+      "Informant reports suggested a high incidence of dementia before death; overall incidence might be 4-19% higher if these data were included.",
+      "10/66 dementia incidence was independently associated with increased age (HR 1·67; 95% CI 1·56-1·79), female sex (0·72; 0·61-0·84), and low education (0·89; 0·81-0·97), but not with occupational attainment (1·04; 0·95-1·13).   \n",
+      "INTERPRETATION Our results provide supportive evidence for the cognitive reserve hypothesis, showing that in middle-income countries as in high-income countries, education, literacy, verbal fluency, and motor sequencing confer substantial protection against the onset of dementia.   \n",
+      "FUNDING Wellcome Trust Health Consequences of Population Change Programme, WHO, US Alzheimer's Association, FONACIT/ CDCH/ UCV."
+    ],
+    "14972169": [
+      "Exposure during the organogenesis stage of the mouse embryo to the model teratogen, hydroxyurea (HU), induces curly tail and limb malformations.",
+      "Oxidative stress contributes to the developmental toxicity of HU.",
+      "Reactive oxygen species (ROS) interact with polyunsaturated bilipid membranes to form α,β-unsaturated reactive aldehydes; 4-hydroxy-2-nonenal (4-HNE), one of the most cytotoxic of these aldehydes, covalently adducts with proteins, lipids, and nucleic acids.",
+      "The goal of the current study is to determine if HU exposure of CD1 mice on gestation day 9 generates region-specific 4-HNE-protein adducts in the embryo and to identify the proteins targeted.",
+      "The formation of 4-HNE-protein adducts was elevated in the caudal region of control embryos; HU exposure further increased 4-HNE-protein adduct formation in this area.",
+      "Interestingly, three of the 4-HNE-modified proteins, glyceraldehyde-3-phosphate dehydrogenase (GAPDH), glutamate oxaloacetate transaminase 2, and aldolase 1, A isoform, are involved in energy metabolism.",
+      "The formation of 4-HNE-GAPDH protein adducts reduced GAPDH enzymatic activity by 20% and attenuated lactate production by 40%.",
+      "Furthermore, HU exposure induced the nuclear translocation of GAPDH in the caudal region of exposed embryos; this nuclear translocation may be associated with the reactivation of oxidized proteins involved in DNA repair, such as apurinic/apyrimidinic endonuclease-1, and the stimulation of E1A-associated P300 protein/creb-binding protein (p300/CBP) activity, initiating cell death in a p53-dependent pathway.",
+      "We propose that GAPDH is a redox-sensitive target in the embryo and may play a role in a stress response during development."
+    ],
+    "16734530": [
+      "BACKGROUND Breast cancer is the most common malignancy in women.",
+      "There is increasing evidence suggesting that ORAI1, components of store-operated calcium channel, play a pivotal role in breast cancer progression and metastasis.   \n",
+      "METHODS A total of 384 female patients with breast cancer were included in this study.",
+      "We selected five representative tagging ORAI1 SNPs from HapMap database with minimum allele frequency (MAF) >10%.",
+      "Genotyping was performed using TaqMan allelic discrimination assay.",
+      "Chi-square (χ²) test was used to analyze statistical differences among control and patient groups in genotype and allelic frequencies.   \n",
+      "RESULTS Two of the ORAI1 SNPs (rs12320939 and rs12313273) were associated with estrogen receptors positive in breast cancer patients under the recessive model.",
+      "When the Bonferroni correction was performed, the significance still existed.",
+      "In addition, rs12320939 also associated with the lymph nodal involvement.   \n",
+      "CONCLUSION We showed that genetic polymorphisms of ORAI1 associated strongly with lymph nodal involvement and estrogen receptors (ERs) positive breast cancer patients in a Taiwanese population."
+    ],
+    "17973630": [
+      "IMPORTANCE Sleep disturbances are most prevalent among older adults and often go untreated.",
+      "Treatment options for sleep disturbances remain limited, and there is a need for community-accessible programs that can improve sleep.   \n",
+      "OBJECTIVE To determine the efficacy of a mind-body medicine intervention, called mindfulness meditation, to promote sleep quality in older adults with moderate sleep disturbances.   \n",
+      "DESIGN, SETTING, AND PARTICIPANTS Randomized clinical trial with 2 parallel groups conducted from January 1 to December 31, 2012, at a medical research center among an older adult sample (mean [SD] age, 66.3 [7.4] years) with moderate sleep disturbances (Pittsburgh Sleep Quality Index [PSQI] >5).   \n",
+      "INTERVENTIONS A standardized mindful awareness practices (MAPs) intervention (n = 24) or a sleep hygiene education (SHE) intervention (n = 25) was randomized to participants, who received a 6-week intervention (2 hours per week) with assigned homework.   \n",
+      "MAIN OUTCOMES AND MEASURES The study was powered to detect between-group differences in moderate sleep disturbance measured via the PSQI at postintervention.",
+      "Secondary outcomes pertained to sleep-related daytime impairment and included validated measures of insomnia symptoms, depression, anxiety, stress, and fatigue, as well as inflammatory signaling via nuclear factor (NF)-κB.   RESULTS Using an intent-to-treat analysis, participants in the MAPs group showed significant improvement relative to those in the SHE group on the PSQI.",
+      "With the MAPs intervention, the mean (SD) PSQIs were 10.2 (1.7) at baseline and 7.4 (1.9) at postintervention.",
+      "With the SHE intervention, the mean (SD) PSQIs were 10.2 (1.8) at baseline and 9.1 (2.0) at postintervention.",
+      "The between-group mean difference was 1.8 (95% CI, 0.6-2.9), with an effect size of 0.89.",
+      "The MAPs group showed significant improvement relative to the SHE group on secondary health outcomes of insomnia symptoms, depression symptoms, fatigue interference, and fatigue severity (P < .05 for all).",
+      "Between-group differences were not observed for anxiety, stress, or NF-κB, although NF-κB concentrations significantly declined over time in both groups (P < .05).   \n",
+      "CONCLUSIONS AND RELEVANCE The use of a community-accessible MAPs intervention resulted in improvements in sleep quality at immediate postintervention, which was superior to a highly structured SHE intervention.",
+      "Formalized mindfulness-based interventions have clinical importance by possibly serving to remediate sleep problems among older adults in the short term, and this effect appears to carry over into reducing sleep-related daytime impairment that has implications for quality of life.   \n",
+      "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT01534338."
+    ],
+    "20420780": [
+      "DNA double-strand breaks (DSBs) are repaired via nonhomologous end-joining (NHEJ) or homologous recombination (HR), but cellular repair processes remain elusive.",
+      "We show here that the ATP-dependent chromatin-remodeling factors, ACF1 and SNF2H, accumulate rapidly at DSBs and are required for DSB repair in human cells.",
+      "If the expression of ACF1 or SNF2H is suppressed, cells become extremely sensitive to X-rays and chemical treatments producing DSBs, and DSBs remain unrepaired.",
+      "ACF1 interacts directly with KU70 and is required for the accumulation of KU proteins at DSBs.",
+      "The KU70/80 complex becomes physically more associated with the chromatin-remodeling factors of the CHRAC complex, which includes ACF1, SNF2H, CHRAC15, and CHRAC17, after treatments producing DSBs.",
+      "Furthermore, the frequency of NHEJ as well as HR induced by DSBs in chromosomal DNA is significantly decreased in cells depleted of either of these factors.",
+      "Thus, ACF1 and its complexes play important roles in DSBs repair."
+    ],
+    "20886584": [
+      "Taxanes have resulted in improved survival for breast cancer patients, but often cause neurological toxicities.",
+      "Identification of biomarkers related to toxicities could be important for dictating treatment regimen.",
+      "We evaluated single nucleotide polymorphisms (SNPs) in the Fanconi Anemia (FA)/BRCA pathway in relation to grade 3/4 neurotoxicities in patients (n = 888) from SWOG0221, a phase III adjuvant trial for breast cancer of 4 dose/schedules of cyclophosphamide (C), doxorubicin (A), and paclitaxel (T).",
+      "In a separate cohort, we measured the correlation of significant FANCD2 SNPs with corresponding gene expression.",
+      "For FANCD2, permutation testing revealed that 4 (out of 20) SNPs were significantly associated with an almost two-fold increased risk of toxicity.",
+      "Two FANCD2 haplotypes were also associated with neurological toxicity, with odds ratios (OR) in the overall population of 1.8 (95% confidence interval (CI) 1.3, 2.5) and 1.7 (95% CI, 1.2, 2.4).",
+      "Although numbers were small, an African-American-specific haplotype was associated with an almost 3-fold increase in risk of neurologic toxicity (OR = 2.84, 95% CI = 1.2, 6.9).",
+      "Expression analyses revealed that significant FANCD2 SNPs were associated with FANCD2 expression levels (P = 0.03).",
+      "There were no associations between SNPs in BRCA1 and neurotoxicities.",
+      "In this trial of CA+T for breast cancer, SNPs in FANCD2, but not in BRCA1, were associated with a 70–80% increase in the odds of grade 3/4 neurological toxicities and increased expression of the gene.",
+      "If replicated, women with these genotypes should be closely monitored for toxicities and could be targeted for preventive measures or alternative therapeutic approaches."
+    ],
+    "21373821": [
+      "A series of 33 patients with combined (injurious) sleepwalking, sleep terrors, and rapid eye movement (REM) sleep behavior disorder (viz.",
+      "\"parasomnia overlap disorder\") was gathered over an 8-year period.",
+      "Patients underwent clinical and polysomnographic evaluations.",
+      "Mean age was 34 +/-",
+      "14 (SD) years; mean age of parasomnia onset was 15 +/-",
+      "16 years (range 1-66); 70% (n = 23) were males.",
+      "An idiopathic subgroup (n = 22) had a significantly earlier mean age of parasomnia onset (9 +/-",
+      "7 years) than a symptomatic subgroup (n = 11) (27 +/-",
+      "23 years, p = 0.002), whose parasomnia began with either of the following: neurologic disorders, n = 6 [congenital Mobius syndrome, narcolepsy, multiple sclerosis, brain tumor (and treatment), brain trauma, indeterminate disorder (exaggerated startle response/atypical cataplexy)]; nocturnal paroxysmal atrial fibrillation, n = 1; posttraumatic stress disorder/major depression, n = 1; chronic ethanol/amphetamine abuse and withdrawal, n = 1; or mixed disorders (schizophrenia, brain trauma, substance abuse), n = 2.",
+      "The rate of DSM-III-R (Diagnostic and Statistical Manual, 3rd edition, revised)",
+      "Axis 1 psychiatric disorders was not elevated; group scores on various psychometric tests were not elevated.",
+      "Forty-five percent (n = 15) had previously received psychologic or psychiatric therapy for their parasomnia, without benefit.",
+      "Treatment outcome was available for n = 20 patients; 90% (n = 18) had substantial parasomnia control with bedtime clonazepam (n = 13), alprazolam and/or carbamazepine (n = 4), or self-hypnosis (n = 1).",
+      "Thus, \"parasomnia overlap disorder\" is a treatable condition that emerges in various clinical settings and can be understood within the context of current knowledge on parasomnias and motor control/dyscontrol during sleep."
+    ],
+    "21439640": [
+      "Tumor-associated macrophages and high levels of cyclooxygenase-2 (COX-2) are associated with poor prognosis in breast cancer patients, but their potential interdependence has not been evaluated.",
+      "The objective of this study was to determine whether macrophages regulate COX-2 expression in breast cancer cells.",
+      "For this purpose, THP-1 cells were cocultured with HCC1954 breast cancer cells.",
+      "Coculture led to increased COX-2 expression in the HCC1954 cells and elevated prostaglandin E(2) levels in conditioned media.",
+      "Similar results were observed when THP-1 cells were incubated with HCC1937 breast cancer cells or when human monocyte-derived macrophages were cocultured with HCC1954 cells.",
+      "Coculture triggered production of reactive oxygen species (ROS) in HCC1954 cells.",
+      "COX-2 induction was blocked in cells preincubated with an reduced nicotinamide adenine dinucleotide phosphate (NADPH) oxidase inhibitor or by silencing p67PHOX, a subunit of NADPH oxidase.",
+      "ROS production triggered activation of Src and mitogen-activated protein kinases (MAPKs).",
+      "Blocking Src or MAPK activities or antagonizing the activator protein-1 (AP-1) transcription factor attenuated COX-2 induction in HCC1954 cells.",
+      "Coculture caused rapid induction of interleukin-1β (IL-1β) in both breast cancer cells and macrophages.",
+      "Increased IL-1β expression was blocked by an interleukin-1 receptor antagonist (IL-1Ra), suggesting autocrine and paracrine effects.",
+      "Importantly, macrophage-induced COX-2 expression was blocked in HCC1954 cells preincubated with IL-1Ra or anti-IL-1β IgG. Together, these results indicate that macrophage-mediated induction of COX-2 in breast cancer cells is a consequence of IL-1β-mediated stimulation of ROS→Src→MAPK→AP-1 signaling.",
+      "IL-1β-dependent induction of COX-2 in breast cancer cells provides a mechanism whereby macrophages contribute to tumor progression and potential therapeutic targets in breast cancer."
+    ],
+    "21472388": [
+      "OBJECTIVE To determine the frequency of moderate and severe hypoglycemia and to identify clinical predictors associated with its occurrence in a large population-based sample of children and adolescents with IDDM.   ",
+      "RESEARCH DESIGN AND METHODS A total of 657 patients (age: 12.1 +/-",
+      "4.4 years, mean +/-",
+      "SD) were included in the study, yielding 1,449 patient-years of data.",
+      "A prospective assessment of severe hypoglycemia (an event resulting in a seizure or coma) and moderate hypoglycemia (an event requiring assistance of another, excluding severe episodes) was made over a 3-year period.",
+      "Patients and caregivers detailed episodes of significant hypoglycemia (moderate and severe events) and these were recorded at each 3-month clinic visit along with HbA1c.",
+      "Data were analyzed using generalized estimating equation models fitted with the exchange correlation structure.   \n",
+      "RESULTS The overall incidence of severe events was 4.8/100 patient-years and of moderate events was 13.1/100 patient-years.",
+      "Over 3 years, severe events occurred in 8.5% of children and moderate events occurred in 26.9%.",
+      "Significant hypoglycemia was rare in the first 12 months after diagnosis.",
+      "Rates of hypoglycemia were increased in children < 6 years of age versus > 6 years of age (40.9 vs. 16.6/100 patient-years, age < or = 6 years vs. age > 6 years, P < 0.001).",
+      "Rates of hypoglycemia doubled when HbA1c fell below 8%, and children with HbA1c < 7% had a threefold increase in both moderate and severe hypoglycemia (e.g., severe episodes 14.9 vs. 4.1/100 patient-years, HbA1c < or = 7% vs. HbA1c > 7%, P < 0.001).",
+      "Most severe events were seizures, and 75% of them occurred at night.",
+      "The majority of events were related to missed meals or increased activity.",
+      "However, in 38% no predisposing factor was evident.   \n",
+      "CONCLUSIONS Newly diagnosed children appear to be protected from severe hypoglycemia.",
+      "Rates increase with lower glycated hemoglobin, especially when mean HbA1c is < 8.0%.",
+      "Younger children, who may be more susceptible to the adverse effects of neuroglycopenia, are at a particular risk of significant hypoglycemia."
+    ],
+    "21793890": [
+      "The oncogenic BCR/ABL tyrosine kinase facilitates the repair of DNA double-strand breaks (DSBs).",
+      "We find that after gamma-irradiation BCR/ABL-positive leukemia cells accumulate more DSBs in comparison to normal cells.",
+      "These lesions are efficiently repaired in a time-dependent fashion by BCR/ABL-stimulated non-homologous end-joining (NHEJ) followed by homologous recombination repair (HRR) mechanisms.",
+      "However, mutations and large deletions were detected in HRR and NHEJ products, respectively, in BCR/ABL-positive leukemia cells.",
+      "We propose that unfaithful repair of DSBs may contribute to genomic instability in the Philadelphia chromosome-positive leukemias."
+    ],
+    "23830488": [
+      "Circadian rhythms are daily oscillations in various biological processes, generated by the feedback loops of eight core circadian genes: Period1 (Per1), Period2 (Per2), Period3 (Per3), Cryptochrome1 (Cry1), Cryptochrome2 (Cry2), Clock, Bmal1 and Casein Kinase I ε (CKIε).",
+      "Recent studies have suggested that circadian genes participate in the growth and development of various cancers.",
+      "This study examined the relations of circadian gene expression to clinicopathological factors and outcomes in patients with colorectal cancer.",
+      "We studied surgical specimens of cancer tissue and adjacent normal mucosa obtained from 202 patients with untreated colorectal cancer.",
+      "The relative expression levels of the circadian genes in the specimens were measured by quantitative real-time, reverse-transcription polymerase chain reaction.",
+      "Expression of the Clock gene and the CKIε gene in cancer tissue were significantly higher compared to that in adjacent normal mucosa.",
+      "Expression of the Per1 and Per3 genes in cancer tissue was significantly lower compared to that in adjacent normal mucosa.",
+      "Analysis of the relations between clinicopathological features and expression of the eight circadian genes in cancer tissue showed that high expression of the Bmal1 gene and low expression of the Per1 gene correlated with liver metastasis.",
+      "On analysis of the relations between outcomes and gene expression, high expression of the Per2 gene was associated with significantly better outcomes than low expression of the Per2 gene.",
+      "Overexpression of the Bmal1 gene and reduced expression of the Per1 gene may thus be useful predictors of liver metastasis.",
+      "Moreover, reduced expression of the Per2 gene may be a predictor of outcomes in patients with colorectal cancer."
+    ],
+    "24346598": [
+      "PURPOSE To assess the efficacy, dose stability, safety, and abuse potential of long-term, nightly benzodiazepine treatment of chronic disorders of disrupted nocturnal sleep.   \n",
+      "PATIENTS AND METHODS During a 12-year period, one author evaluated and treated 170 adult referrals for > or = 6 months with nightly benzodiazepine therapy for longstanding, sleep-disruptive disorders: injurious sleepwalking and sleep terrors (69); rapid eye movement sleep behavior disorder (52); chronic, severe insomnia (25); and restless legs syndrome/periodic limb movement disorder (24).   \n",
+      "RESULTS Complete/substantial control of the sleep disorders was achieved by 146 patients (86%); 8% had adverse effects requiring medication changes; 2% had relapses of alcohol or chemical abuse requiring hospitalization; another 2% at times misused their medications.",
+      "A total of 136 patients received clonazepam nightly for a mean 3.5 (+/-",
+      "2.4) years, with no significant difference in inital versus final mean dose: 0.77 mg (+/- 0.46) versus 1.10 mg (+/- 0.96).",
+      "Similar results were obtained with chronic alprazolam treatment and with other benzodiazepine treatments.   \n",
+      "CONCLUSION Long-term, nightly benzodiazepine treatment of injurious parasomnias and other disorders of disrupted nocturnal sleep resulted in sustained efficacy in most cases, with low risk of dosage tolerance, adverse effects, or abuse.",
+      "Data from this study on the treatment of chronic, severe insomnia (a small subset of all insomnia) are not generalizable to the typical insomnia patient."
+    ],
+    "24349992": [
+      "Loss of stromal fibroblast caveolin-1 (Cav-1) is a powerful single independent predictor of poor prognosis in human breast cancer patients, and is associated with early tumor recurrence, lymph node metastasis and tamoxifen-resistance.",
+      "We developed a novel co-culture system to understand the mechanism(s) by which a loss of stromal fibroblast Cav-1 induces a \"lethal tumor micro-environment.",
+      "\"",
+      "Here, we propose a new paradigm to explain the powerful prognostic value of stromal Cav-1.",
+      "In this model, cancer cells induce oxidative stress in cancer-associated fibroblasts, which then acts as a \"metabolic\" and \"mutagenic\" motor to drive tumor-stroma co-evolution, DNA damage and aneuploidy in cancer cells.",
+      "More specifically, we show that an acute loss of Cav-1 expression leads to mitochondrial dysfunction, oxidative stress and aerobic glycolysis in cancer associated fibroblasts.",
+      "Also, we propose that defective mitochondria are removed from cancer-associated fibroblasts by autophagy/mitophagy that is induced by oxidative stress.",
+      "As a consequence, cancer associated fibroblasts provide nutrients (such as lactate) to stimulate mitochondrial biogenesis and oxidative metabolism in adjacent cancer cells (the \"Reverse Warburg Effect\").",
+      "We provide evidence that oxidative stress in cancer-associated fibroblasts is sufficient to induce genomic instability in adjacent cancer cells, via a bystander effect, potentially increasing their aggressive behavior.",
+      "Finally, we directly demonstrate that nitric oxide (NO) over-production, secondary to Cav-1 loss, is the root cause for mitochondrial dysfunction in cancer associated fibroblasts.",
+      "In support of this notion, treatment with anti-oxidants (such as N-acetyl-cysteine, metformin and quercetin) or NO inhibitors (L-NAME) was sufficient to reverse many of the cancer-associated fibroblast phenotypes that we describe.",
+      "Thus, cancer cells use \"oxidative stress\" in adjacent fibroblasts (i) as an \"engine\" to fuel their own survival via the stromal production of nutrients and (ii) to drive their own mutagenic evolution towards a more aggressive phenotype, by promoting genomic instability.",
+      "We also present evidence that the \"field effect\" in cancer biology could also be related to the stromal production of ROS and NO species.",
+      "eNOS-expressing fibroblasts have the ability to downregulate Cav-1 and induce mitochondrial dysfunction in adjacent fibroblasts that do not express eNOS.",
+      "As such, the effects of stromal oxidative stress can be laterally propagated, amplified and are effectively \"contagious\"--spread from cell-to-cell like a virus--creating an \"oncogenic/mutagenic\" field promoting widespread DNA damage."
+    ],
+    "24865781": [
+      "Forty-one recurrent tension headache sufferers were randomly assigned to either cognitive-behavioral therapy (administered in a primarily home-based treatment protocol) or to amitriptyline therapy (with dosage individualized at 25, 50, or 75 mg/day).",
+      "Cognitive-behavioral therapy and amitriptyline each yielded clinically significant improvements in headache activity, both when improvement was assessed with patient daily recordings (56% and 27% reduction in headache index, respectively), and when improvement was assessed with neurologist ratings of clinical improvement (94% and 69% of patients rated at least moderately improved, respectively).",
+      "In instances where differences in treatment effectiveness were observed (headache index, somatic complaints, perceptions of control of headache activity), cognitive-behavioral therapy yielded somewhat more positive outcomes than did amitriptyline.",
+      "Neither treatment, however, eliminated headache problems."
+    ],
+    "25462689": [
+      "We have investigated HO endonuclease-induced double-strand break (DSB) recombination and repair in a LACZ duplication plasmid in yeast.",
+      "A 117-bp MATa fragment, embedded in one copy of LACZ, served as a site for initiation of a DSB when HO endonuclease was expressed.",
+      "The DSB could be repaired using wild-type sequences located on a second, promoterless, copy of LACZ on the same plasmid.",
+      "In contrast to normal mating-type switching, crossing-over associated with gene conversion occurred at least 50% of the time.",
+      "The proportion of conversion events accompanied by exchange was greater when the two copies of LACZ were in direct orientation (80%), than when inverted (50%).",
+      "In addition, the fraction of plasmids lost was significantly greater in the inverted orientation.",
+      "The kinetics of appearance of intermediates and final products were also monitored.",
+      "The repair of the DSB is slow, requiring at least an hour from the detection of the HO-cut fragments to completion of repair.",
+      "Surprisingly, the appearance of the two reciprocal products of crossing over did not occur with the same kinetics.",
+      "For example, when the two LACZ sequences were in the direct orientation, the HO-induced formation of a large circular deletion product was not accompanied by the appearance of a small circular reciprocal product.",
+      "We suggest that these differences may reflect two kinetically separable processes, one involving only one cut end and the other resulting from the concerted participation of both ends of the DSB."
+    ],
+    "25813706": [
+      "Nuclear extracts derived from HeLa and Drosophila melanogaster KC cell lines have been found to correct single base-base mispairs within open circular DNA heteroduplexes containing a strand-specific, site-specific incision located 808 base pairs from the mismatch.",
+      "Correction in both extract systems is strand specific, being highly biased to the incised DNA strand.",
+      "Different mispairs within a homologous set of heteroduplexes were processed with different efficiencies (G.T greater than G.G approximately equal to A.C greater than C.C), and correction was accompanied by mismatch-dependent DNA synthesis localized to the region spanning the mispair and the strand break, thus demonstrating that mismatch recognition is associated with the repair reaction.",
+      "Correction of each of these heteroduplexes was abolished by aphidicolin but was relatively insensitive to the presence of high concentrations of ddTTP, indicating probable involvement of alpha and/or delta class DNA polymerase(s).",
+      "These findings suggest that higher eukaryotic cells possess a general, strand-specific mismatch repair system analogous to the Escherichia coli mutHLS and the Streptococcus pneumoniae hexAB pathways, systems that contribute in a major way to the genetic stability of these bacterial species."
+    ],
+    "30122260": [
+      "DNA double-strand breaks (DSBs) are highly hazardous for genome integrity because they have the potential to cause mutations, chromosomal rearrangements and genomic instability.",
+      "The cellular response to DSBs is orchestrated by signal transduction pathways, known as DNA damage checkpoints, which are conserved from yeasts to humans.",
+      "These pathways can sense DNA damage and transduce this information to specific cellular targets, which in turn regulate cell cycle transitions and DNA repair.",
+      "The mammalian protein kinases ATM and ATR, as well as their budding yeast corresponding orthologs Tel1 and Mec1, act as master regulators of the checkpoint response to DSBs.",
+      "Here, we review the early steps of DSB processing and the role of DNA-end structures in activating ATM/Tel1 and ATR/Mec1 in an orderly and reciprocal manner."
+    ],
+    "37583120": [
+      "OBJECTIVE Obesity and being overweight during adulthood have been consistently linked to increased risk for development of dementia later in life, especially Alzheimer's disease.",
+      "They have also been associated with cognitive dysfunction and brain structural alterations in otherwise healthy adults.",
+      "Although proton magnetic resonance spectroscopy may distinguish between neuronal and glial components of the brain and may point to neurobiological mechanisms underlying brain atrophy and cognitive changes, no spectroscopic studies have yet assessed the relationships between adiposity and brain metabolites.   \n",
+      "METHODS We have utilized magnetic resonance imaging and proton magnetic resonance spectroscopic imaging data from 50 healthy middle-aged participants (mean age, 41.7 +/-",
+      "8.5 years; 17 women), who were scanned as control subjects for another study.   \n",
+      "RESULTS After adjustment for age and sex, greater body mass indices (BMIs) correlated with: (1) lower concentrations of N-acetylaspartate (spectroscopic marker of neuronal viability) in frontal (p = 0.001), parietal (p = 0.006), and temporal (p = 0.008) white matter; (2) lower N-acetylaspartate in frontal gray matter (p = 0.01); and (3) lower concentrations of choline-containing metabolites (associated with membrane metabolism) in frontal white matter (p = 0.05).   \n",
+      "INTERPRETATION These results suggest that increased BMI at midlife is associated with neuronal and/or myelin abnormalities, primarily in the frontal lobe.",
+      "Because white matter in the frontal lobes is more prone to the effects of aging than in other lobes, our results may reflect accelerated aging in individuals with high levels of adiposity.",
+      "Thus, greater BMI may increase the odds of developing an age-related disease, such as Alzheimer's disease."
+    ],
+    "40234452": [
+      "Mouse long-term hematopoietic reconstituting cells exist in the c-Kit+Sca-1+Lin- (KSL) cell population; among them, CD34(low/-) cells represent the most highly purified population of hematopoietic stem cells in the adult bone marrow.",
+      "Here, we demonstrate that retrovirus-mediated transduction of CD34(low/-)c-Kit+Sca-1+Lin- (34-KSL) cells with the HES-1 gene, which encodes a basic helix-loop-helix transcription factor functioning downstream of the Notch receptor, and is a key molecule for the growth phase of neural stem cells in the embryo, preserves the long-term reconstituting activity of these cells in vitro.",
+      "We also show that cells derived from the HES-1-transduced 34-KSL population produce progenies characterized by negative Hoechst dye staining, which defines the side population, and by CD34(low/-) profile in the bone marrow KSL population in each recipient mouse at ratios 3.5- and 7.8-fold those produced by nontransduced 34-KSL-derived competitor cells.",
+      "We conclude that HES-1 preserves the long-term reconstituting hematopoietic activity of 34-KSL stem cells ex vivo.",
+      "Up-regulation of HES-1 protein in the 34-KSL population before unnecessary cell division, that is, without retrovirus transduction, may represent a potent approach to absolute expansion of hematopoietic stem cells."
+    ],
+    "41264017": [
+      "BACKGROUND The prevalence of Alzheimer disease (AD) is increasing in the elderly, and vascular risk factors may increase its risk.   \n",
+      "OBJECTIVE To explore the association of the aggregation of vascular risk factors with AD.   \n",
+      "METHODS The authors followed 1,138 individuals without dementia at baseline (mean age 76.2) for a mean of 5.5 years.",
+      "The presence of vascular risk factors was related to incident possible and probable AD.   \n",
+      "RESULTS Four risk factors (diabetes, hypertension, heart disease, and current smoking) were associated with a higher risk of AD (p < 0.10) when analyzed individually.",
+      "The risk of AD increased with the number of risk factors (diabetes + hypertension + heart disease + current smoking).",
+      "The adjusted hazards ratio of probable AD for the presence of three or more risk factors was 3.4 (95% CI: 1.8, 6.3; p for trend < 0.0001) compared with no risk factors.",
+      "Diabetes and current smoking were the strongest risk factors in isolation or in clusters, but hypertension and heart disease were also related to a higher risk of AD when clustered with diabetes, smoking, or each other.   \n",
+      "CONCLUSIONS The risk of Alzheimer disease (AD) increased with the number of vascular risk factors.",
+      "Diabetes and current smoking were the strongest risk factors, but clusters including hypertension and heart disease also increased the risk of AD.",
+      "These associations are unlikely to be explained by misclassification of the outcome, given strong associations when only probable AD is considered."
+    ],
+    "42520882": [
+      "Expansion of (CTG)•(CAG) repeats, the cause of 14 or more diseases, is presumed to arise through escaped repair of slipped DNAs.",
+      "We report the fidelity of slipped-DNA repair using human cell extracts and DNAs with slip-outs of (CAG)20 or (CTG)20.",
+      "Three outcomes occurred: correct repair, escaped repair and error-prone repair.",
+      "The choice of repair path depended on nick location and slip-out composition (CAG or CTG).",
+      "A new form of error-prone repair was detected whereby excess repeats were incompletely excised, constituting a previously unknown path to generate expansions but not deletions.",
+      "Neuron-like cell extracts yielded each of the three repair outcomes, supporting a role for these processes in (CTG)•(CAG) instability in patient post-mitotic brain cells.",
+      "Mismatch repair (MMR) and nucleotide excision repair (NER) proteins hMSH2, hMSH3, hMLH1, XPF, XPG or polymerase β were not required—indicating that their role in instability may precede that of slip-out processing.",
+      "Differential processing of slipped repeats may explain the differences in mutation patterns between various disease loci or tissues."
+    ],
+    "44172171": [
+      "The RNA-guided DNA endonuclease Cas9 is a powerful tool for genome editing.",
+      "Little is known about the kinetics and fidelity of the double-strand break (DSB) repair process that follows a Cas9 cutting event in living cells.",
+      "Here, we developed a strategy to measure the kinetics of DSB repair for single loci in human cells.",
+      "Quantitative modeling of repaired DNA in time series after Cas9 activation reveals variable and often slow repair rates, with half-life times up to ∼10 hr.",
+      "Furthermore, repair of the DSBs tends to be error prone.",
+      "Both classical and microhomology-mediated end joining pathways contribute to the erroneous repair.",
+      "Estimation of their individual rate constants indicates that the balance between these two pathways changes over time and can be altered by additional ionizing radiation.",
+      "Our approach provides quantitative insights into DSB repair kinetics and fidelity in single loci and indicates that Cas9-induced DSBs are repaired in an unusual manner."
+    ],
+    "45638119": [
+      "Application of stem cell biology to breast cancer research has been limited by the lack of simple methods for identification and isolation of normal and malignant stem cells.",
+      "Utilizing in vitro and in vivo experimental systems, we show that normal and cancer human mammary epithelial cells with increased aldehyde dehydrogenase activity (ALDH) have stem/progenitor properties.",
+      "These cells contain the subpopulation of normal breast epithelium with the broadest lineage differentiation potential and greatest growth capacity in a xenotransplant model.",
+      "In breast carcinomas, high ALDH activity identifies the tumorigenic cell fraction, capable of self-renewal and of generating tumors that recapitulate the heterogeneity of the parental tumor.",
+      "In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis.",
+      "These findings offer an important new tool for the study of normal and malignant breast stem cells and facilitate the clinical application of stem cell concepts."
+    ]
+  }
+}

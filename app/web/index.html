@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClaimCheck — Scientific claim verification</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/workspace.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="/"><img src="/assets/mark.svg" width="35" height="36" alt="">ClaimCheck</a>
+      <button id="help" type="button"><svg class="icon"><use href="/assets/icons.svg#CircleHelp"/></svg>How it works</button>
+      <a href="/docs" target="_blank" rel="noopener" class="docs">API docs<svg class="icon"><use href="/assets/icons.svg#ArrowUpRight"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="pageTitle">
+      <div class="wrap">
+        <div class="intro">
+          <h1 id="pageTitle">Verify a scientific <em>claim.</em></h1>
+          <p>Check your claim against 5,183 research abstracts in the SciFact corpus.</p>
+        </div>
+        <form id="verify">
+          <div class="entry">
+            <textarea required maxlength="8192" rows="2" aria-label="Scientific claim" id="claim" placeholder="Enter a scientific claim in English…" spellcheck="false"></textarea>
+            <button type="button" id="clear" aria-label="Clear claim" title="Clear claim"><svg class="icon"><use href="/assets/icons.svg#X"/></svg></button>
+          </div>
+          <div class="toolbar">
+            <label class="mode">
+              <svg class="icon"><use href="/assets/icons.svg#Layers"/></svg>
+              <select id="method" aria-label="Retrieval method">
+                <option value="dense">Dense retrieval</option>
+                <option value="hybrid_rerank">Hybrid + rerank</option>
+              </select>
+              <svg class="icon"><use href="/assets/icons.svg#ChevronDown"/></svg>
+            </label>
+            <label class="switch">
+              <input id="compare" type="checkbox" role="switch">
+              <span class="track"></span>Compare modes
+            </label>
+            <button class="primary" id="submit" type="submit">
+              <span>Verify claim</span><svg class="icon"><use href="/assets/icons.svg#ArrowRight"/></svg>
+            </button>
+          </div>
+        </form>
+        <p id="usage" hidden></p>
+        <div class="examples" id="examples"><span>Try an example</span></div>
+      </div>
+    </section>
+    <section class="wrap" id="results" aria-label="Verification results" tabindex="-1"></section>
+    <div id="announce" class="sr-only" role="status" aria-live="polite"></div>
+  </main>
+  <dialog id="reader" aria-labelledby="dialogTitle">
+    <div class="dialog-header">
+      <h2 id="dialogTitle"></h2>
+      <button id="close" aria-label="Close dialog"><svg class="icon"><use href="/assets/icons.svg#X"/></svg></button>
+    </div>
+    <div id="contents"></div>
+  </dialog>
+  <noscript>Enable JavaScript to verify a claim and inspect its sources.</noscript>
+</body>
+</html>
